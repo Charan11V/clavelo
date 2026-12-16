@@ -3,6 +3,7 @@
   "name": "clavelo",
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
+  // Static export only — do not run OpenNext.
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
