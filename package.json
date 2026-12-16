@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "npx wrangler@4.175.0 deploy --config ./wrangler.jsonc --assets=./out --x-autoconfig=false"
+    "deploy": "npx wrangler@4.175.0 deploy --config ./wrangler.jsonc --assets=./out --autoconfig=false"
   },
   "dependencies": {
     "framer-motion": "^13.4.2",
